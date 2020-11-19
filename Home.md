@@ -1,6 +1,8 @@
 # Welcome to the Recipe-Book-app wiki!
 
 https://1902884pa.azurewebsites.net/drinks.php
+or
+https://1902883.azurewebsites.net/drinks.php
 
 ## Purpose of the RecipeBook app
 The web app RecipeBook is an application to save the user's recipes. Thanks to that the user has the access to own recipes whenever he/she needs to prepare food or drinks. We cook and prepare food daily, very often we want to cook similar dishes or prepare similar drinks to what we had recently. But if we cook without cookbooks, we forget what ingredients we added the previous time, and what was the preparation process.
